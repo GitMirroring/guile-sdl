@@ -1,3 +1,11 @@
+2015-03-22  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[C int] Elide some used-immediately-after-assigned local vars.
+
+	* sdlgfx.c (roto_zoom_surface, roto_zoom_surface_xy)
+	(zoom_surface, shrink_surface): Delete local var ‘new_surface’;
+	move assigned expression to where it was previously used.
+
 2015-03-14  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[build] Support "configure --disable-embedded-gfx".
