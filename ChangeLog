@@ -1,3 +1,9 @@
+2020-11-08  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[build] Suppress Guile "auto-compilation".
+
+	* configure.ac: Set GUILE_AUTO_COMPILE; export it.
+
 2015-03-14  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[build] Support "configure --disable-embedded-gfx".

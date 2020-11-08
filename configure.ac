@@ -21,6 +21,10 @@ AC_CONFIG_MACRO_DIR([build-aux])
 AC_CONFIG_HEADERS([src/config.h])
 AM_INIT_AUTOMAKE([1.12.2 gnu serial-tests no-dist-gzip dist-lzip dist-xz])
 
+# Make sure configuration doesn't auto-compile anything.
+GUILE_AUTO_COMPILE=0
+export GUILE_AUTO_COMPILE
+
 AC_ARG_VAR([IMFI_CFLAGS],[
   additional flags for compiling the SDL_gfx imagefilter functions,
   appended to the normal CFLAGS (see README)
