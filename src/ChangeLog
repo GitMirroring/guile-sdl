@@ -1,5 +1,16 @@
 2021-12-07  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[C int] Fix some duplicate ‘const’ warnings
+
+	Caught by GCC 10 -Wduplicate-decl-specifier.
+
+	* guile-sdl.h (struct symset): For member ‘name’,
+	move 2nd ‘const’ between ‘*’ and variable name.
+	(kp_t): Likewise. for member ‘val’.
+	(struct flagstash): Likewise for member ‘val’.
+
+2021-12-07  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[C] Call ‘XInitThreads’ as part of ‘(sdl sdl)’ init
 
 	This fixes a crash encounted in ../test/cursor.scm

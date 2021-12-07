@@ -189,12 +189,12 @@ void scm_init_ ## frag ## _module (void) { func (); }
 
 struct symset {
   const size_t      count;
-  const char const *name;
+  const char * const name;
   const uint8_t    *pool;
 };
 
 typedef struct {
-  const long const *val;
+  const long * const val;
   SCM *linear;
   SCM table;
   bool classic;
@@ -203,7 +203,7 @@ typedef struct {
 } kp_t;
 
 typedef struct flagstash {
-  const unsigned long const *val;
+  const unsigned long * const val;
   SCM *linear;
   SCM ht;
   unsigned long full;
