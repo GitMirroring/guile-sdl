@@ -42,7 +42,7 @@ m4_pushdef([ENABLE],  [enable_]$1)
 m4_pushdef([ENABLED], [test $[]ENABLE = yes])
 m4_pushdef([COND],    [AS_TR_CPP([HAVE_]$1)])
 
-AC_ARG_ENABLE([$1],[AC_HELP_STRING([--disable-$1],
+AC_ARG_ENABLE([$1],[AS_HELP_STRING([--disable-$1],
 [omit bindings for SDL_$1 (default=enabled)])],:,[ENABLE=yes])
 AS_IF([ENABLED],[
   dnl Use ":" to avoid prepending to $LIBS.

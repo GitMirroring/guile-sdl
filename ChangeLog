@@ -1,3 +1,13 @@
+2021-12-07  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[build int] Convert AC_HELP_STRING to AS_HELP_STRING
+
+	This is a straightforward replacement prompted by a
+	warning from newer versions of Autoconf.
+
+	* build-aux/guile-sdl.m4 (GUILE_SDL_OPTLIB): ...here.
+	* configure.ac (--embedded-gfx): Likewise.
+
 2020-11-08  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[build] Suppress Guile "auto-compilation".
