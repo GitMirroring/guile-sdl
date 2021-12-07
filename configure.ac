@@ -102,6 +102,12 @@ AC_CHECK_LIB([SDL_image],[IMG_Load],
  [LIBS="$LIBS -lSDL_image"],
  [GSDL_BUMMER([SDL_image library])])
 
+dnl Check for SDL_gfx unless using embedded version.
+AS_IF([test xyes = x"$enable_embedded_gfx"],:,
+ [AC_CHECK_LIB([SDL_gfx],[pixelColor],
+  [LIBS="$LIBS -lSDL_gfx"],
+  [GSDL_BUMMER([SDL_gfx library])])])
+
 dnl Bindings for optional libs.
 GUILE_SDL_OPTLIB([mixer],[Mix_OpenAudio])
 GUILE_SDL_OPTLIB([ttf],[TTF_Init])

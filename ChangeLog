@@ -1,5 +1,12 @@
 2021-12-07  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[build] If "configure --disable-embedded-gfx", check for SDL_gfx
+
+	* configure.ac (SDL_gfx): New AC_CHECK_LIB,
+	but conditional on ‘enable_embedded_gfx’.
+
+2021-12-07  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[build int] Don't bother w/ AC_PROG_CC_C99
 
 	* configure.ac (AC_PROG_CC): Use instead of AC_PROG_CC_C99.
