@@ -44,8 +44,8 @@ AM_CONDITIONAL([EMBGFX],[test xyes = x"$enable_embedded_gfx"])
 LT_PREREQ([2.4.2])
 LT_INIT([dlopen disable-static]) dnl module only
 
-AC_PROG_CC_C99
-AS_IF([test x"$ac_cv_prog_cc_c99" = xno],
+AC_PROG_CC
+AS_IF([test "$ac_prog_cc_stdc" = c89],
 [GSDL_BUMMER([C99 compiler])])
 
 AS_IF([test x"$GCC" = xyes],[keepinside='--visibility=hidden'])

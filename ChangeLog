@@ -1,5 +1,12 @@
 2021-12-07  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[build int] Don't bother w/ AC_PROG_CC_C99
+
+	* configure.ac (AC_PROG_CC): Use instead of AC_PROG_CC_C99.
+	Also, change var to check to ‘ac_prog_cc_stdc’.
+
+2021-12-07  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[build int] Convert AC_HELP_STRING to AS_HELP_STRING
 
 	This is a straightforward replacement prompted by a
