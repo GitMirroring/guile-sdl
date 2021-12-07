@@ -61,6 +61,7 @@ It lives in the repo but is not included in the distribution.
 *** assume ‘NULL’ is all bits zero
 *** ChangeLog
 ***** ttn-style: TITLE LF LF {BLURB LF LF}* BODY
+***** TITLE need not end with punctuation
 ***** exclude titles suffixed "; nfc." (no functional change)
 
 * copyright update policy
