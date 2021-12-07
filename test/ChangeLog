@@ -1,3 +1,9 @@
+2021-12-07  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[v] If audio cannot be initialized, skip mixer.scm
+
+	* mixer.scm: Exit 77 if audio cannot be initialized.
+
 2015-03-08  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	Release: 0.5.2

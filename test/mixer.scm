@@ -26,7 +26,8 @@
 (SDL:init 'audio)
 
 ;; initialize the audio device
-(MIXER:open-audio)
+(or (MIXER:open-audio)
+    (exit-77 "could not open audio"))
 
 ;; display audio device info
 (call-with-values MIXER:device-ffc
