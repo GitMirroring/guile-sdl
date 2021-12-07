@@ -1,3 +1,9 @@
+2021-12-07  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[build] Specify forward scan for ‘$(gx) c-tsar’
+
+	* Makefile.am (c_docscan): ...here, as option ‘-F’.
+
 2015-03-22  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[C int] Elide some used-immediately-after-assigned local vars.

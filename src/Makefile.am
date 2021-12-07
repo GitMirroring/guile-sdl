@@ -105,7 +105,7 @@ snarfcppopts	= $(DEFS) $(DEFAULT_INCLUDES) $(AM_CPPFLAGS) $(CPPFLAGS)
 
 if MAINT_MODE
 coding = -c utf-8
-c_docscan = $(gx) c-tsar $(coding) -f $@ -m
+c_docscan = $(gx) c-tsar $(coding) -F -f $@ -m
 c_usual_args = update $^ -- $(snarfcppopts)
 
 noinst_DATA += sdl.tsar
