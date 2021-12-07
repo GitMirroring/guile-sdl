@@ -1,5 +1,14 @@
 2021-12-07  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[C] Fix bug: Allocate enough space to print SDL-Surface object
+
+	On 64-bit systems, ‘printf’ "%d" can be pretty big!
+	Caught by GCC 10 warning.
+
+	* sdlsurface.c (print_surface): Bump ‘buf’ size up to 80.
+
+2021-12-07  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[C int] Fix some duplicate ‘const’ warnings
 
 	Caught by GCC 10 -Wduplicate-decl-specifier.

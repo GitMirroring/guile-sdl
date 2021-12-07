@@ -57,14 +57,14 @@ int
 print_surface (SCM surface_smob, SCM port, UNUSED scm_print_state *pstate)
 {
   SDL_Surface *surface = UNPACK_SURFACE (surface_smob);
-  char buf[64], sbuf[64];
+  char buf[80], sbuf[64];
 
   if (surface)
     snprintf (sbuf, 64, "%dx%d %d bpp",
               surface->w, surface->h,
               surface->format->BitsPerPixel);
 
-  snprintf (buf, 64, "#<%s %s>", surface_nick, surface ? sbuf : "NULL");
+  snprintf (buf, 80, "#<%s %s>", surface_nick, surface ? sbuf : "NULL");
   scm_puts (buf, port);
   return 1;
 }
