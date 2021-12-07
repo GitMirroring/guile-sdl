@@ -1,5 +1,22 @@
 2021-12-07  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[C] Call ‘XInitThreads’ as part of ‘(sdl sdl)’ init
+
+	This fixes a crash encounted in ../test/cursor.scm
+	where XCB panics on an unhandled sequence number and aborts.
+	Some background:
+	https://codeberg.org/sabotage-linux/sabotage/src/branch/master/KEEP/sdl-XInitThreads.patch
+
+	Light testing shows that calling ‘XInitThreads’ multiple times
+	has no ill effect, so this change is future proof in the sense
+	that should future SDL "properly" call ‘XInitThreads’, the call
+	here will be effectively a nop.  (So thinks the goofy maintainer!)
+
+	* sdl.c: #include <X11/Xlib.h>.
+	(init_module): Call ‘XInitThreads’ first, before everything.
+
+2021-12-07  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[build] Specify forward scan for ‘$(gx) c-tsar’
 
 	* Makefile.am (c_docscan): ...here, as option ‘-F’.

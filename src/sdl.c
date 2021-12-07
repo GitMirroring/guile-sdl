@@ -16,6 +16,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
+#include <X11/Xlib.h>                   /* XInitThreads */
 #include "guile-sdl.h"
 
 struct obtw *btw;
@@ -183,6 +184,11 @@ static
 void
 init_module (void)
 {
+  /* Some versions of X are based on XCB, which is particular about
+     threads being initialized from a multi-threaded client.
+     This is the earliest we can do it.  */
+  XInitThreads ();
+
   /* Oh, by the way...  */
   btw = calloc (1, sizeof (*btw));
 
