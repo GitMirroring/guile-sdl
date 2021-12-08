@@ -1,3 +1,9 @@
+2021-12-08  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[v] Suppress Guile "auto-compilation" for "make check"
+
+	* zow.in: Set env var ‘GUILE_AUTO_COMPILE’; export it.
+
 2021-12-07  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[v] If audio cannot be initialized, skip mixer.scm

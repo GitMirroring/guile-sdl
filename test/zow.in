@@ -16,6 +16,10 @@
 
 test x"$DEBUG" = x || dopt='--debug'
 
+# Make sure testing doesn't auto-compile anything.
+GUILE_AUTO_COMPILE=0
+export GUILE_AUTO_COMPILE
+
 prefix=`pwd`/.simu
 exec_prefix="@exec_prefix@"
 libdir="@libdir@"
