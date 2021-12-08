@@ -1,5 +1,12 @@
 2021-12-08  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[build] Make sed scripts installation optional
+
+	* configure.ac (sed-scripts-installation): New AC_ARG_ENABLE.
+	(INSTSED): New AM_CONDITIONAL.
+
+2021-12-08  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[build] Arrange to compile embedded SDL_gfx more slackfully
 
 	* configure.ac (SLACKFUL_CFLAGS): New AC_SUBST, set

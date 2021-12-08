@@ -33,6 +33,14 @@ AC_ARG_VAR([IMFI_CFLAGS],[
 SNUGGLE_MAINT_MODE
 SNUGGLE_SET_SOFIXFLAGS
 
+AC_ARG_ENABLE([sed-scripts-installation],
+[AS_HELP_STRING([--enable-sed-scripts-installation],
+ [install in $(pkgdatadir)/0.5 some sed scripts to help
+  transition client code from pre-0.5.0 to current,
+  not recommended for new Guile-SDL installation
+  (default: do not install)])],:,[enable_sed_scripts_installation=no])
+AM_CONDITIONAL([INSTSED],[test xyes = x"$enable_sed_scripts_installation"])
+
 AC_ARG_ENABLE([embedded-gfx],[AS_HELP_STRING([--disable-embedded-gfx],
 [use the system SDL_gfx instead of embedding the one shipped with
  Guile-SDL (default: use embedded)])],:,[enable_embedded_gfx=yes])

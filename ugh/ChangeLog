@@ -1,3 +1,10 @@
+2021-12-08  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[build] Make sed scripts installation optional
+
+	* Makefile.am (dist_ugh5_DATA):
+	Surround definition w/ ‘if INSTSED’..‘endif’.
+
 2013-07-19  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	Release: 0.5.0
