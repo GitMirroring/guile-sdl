@@ -1,5 +1,11 @@
 2021-12-08  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[build int] Update ax_gcc_x86_cpuid.m4 from GNU Autoconf-Archive
+
+	* build-aux/ax_gcc_x86_cpuid.m4: Update.
+
+2021-12-08  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[build] Make sed scripts installation optional
 
 	* configure.ac (sed-scripts-installation): New AC_ARG_ENABLE.
