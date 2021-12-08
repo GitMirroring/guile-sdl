@@ -80,7 +80,7 @@
 	* Makefile.am (dist_ugh5_DATA): Add overlay.sed.
 
 
-Copyright (C) 2013 Thien-Thi Nguyen
+Copyright (C) 2013, 2021 Thien-Thi Nguyen
 
 Copying and distribution of this file, with or without modification,
 are permitted provided the copyright notice and this notice are preserved.
