@@ -1,3 +1,10 @@
+2021-12-08  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[build] Arrange to compile embedded SDL_gfx more slackfully
+
+	* configure.ac (SLACKFUL_CFLAGS): New AC_SUBST, set
+	only if using embedded SDL_gfx and compiler is GCC.
+
 2021-12-07  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[build] If "configure --disable-embedded-gfx", check for SDL_gfx

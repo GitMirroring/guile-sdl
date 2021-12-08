@@ -146,6 +146,18 @@ AC_SUBST([NORMAL_CFLAGS])
 
 CFLAGS=
 
+# The embedded SDL_gfx uses a Duff's Device construct that
+# triggers voluminous GCC -Wimplicit-fallthrough spewage.
+# Also there are many "unused" variables and parameters.
+AS_IF([test xyes = x"$enable_embedded_gfx" && test xyes = x"$GCC"],
+ [SLACKFUL_CFLAGS=']m4_foreach_w([name],m4_normalize(
+   implicit-fallthrough \
+   unused-but-set \
+   unused \
+  ),[ -Wno-name])['])
+
+AC_SUBST([SLACKFUL_CFLAGS])
+
 ##----------------------------------------------------------------------------
 ##: write it out
 

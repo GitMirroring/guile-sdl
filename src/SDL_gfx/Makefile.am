@@ -16,7 +16,7 @@
 ## along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 AM_CPPFLAGS = $(SDL_CFLAGS)
-AM_CFLAGS = $(keepinside) $(NORMAL_CFLAGS)
+AM_CFLAGS = $(keepinside) $(NORMAL_CFLAGS) $(SLACKFUL_CFLAGS)
 
 noinst_LTLIBRARIES = libSDL_gfx.la
 
