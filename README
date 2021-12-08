@@ -2,7 +2,7 @@ Welcome! (or "☡ Guile ∘ SDL ∞")
 ===============================
 
 	Guile-SDL is a set of modules that provide bindings for various
-	Simple DirectMedia Layer (http://www.libsdl.org) libraries.
+	Simple DirectMedia Layer (https://www.libsdl.org) libraries.
 
 	Most of the SDL functions are wrapped, with the exception of a
 	few functions that are too C-centric.  The SDL threads, audio

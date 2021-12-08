@@ -85,7 +85,7 @@ SNUGGLE_GUILE_LIBSITE_DIR([gsdl])
 
 AM_PATH_SDL([1.2.0],[:],[GSDL_BUMMER([SDL version $SDL_VERSION])])
 
-# <http://wiki.libsdl.org/FAQDevelopment> sez:
+# <https://wiki.libsdl.org/FAQDevelopment> sez:
 #
 #   The most portable way to include SDL headers is
 #   to use quotes around the header name:
