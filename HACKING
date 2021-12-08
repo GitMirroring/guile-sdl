@@ -50,7 +50,7 @@ It lives in the repo but is not included in the distribution.
 *** usual GNU stuff: Libtool, Autoconf, Automake
 *** GNU Guile (see [[portability]] above)
 *** SDL 1.2
-*** [[http://www.gnuvola.org/software/guile-baux/][Guile-BAUX]]
+*** [[https://www.gnuvola.org/software/guile-baux/][Guile-BAUX]]
 
 * coding standards
 *** C code: indent -nut
