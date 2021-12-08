@@ -1,3 +1,9 @@
+2021-12-08  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[doc] Use https in SDL homepage URL
+
+	* guile-sdl.texi (Top): ...here, in intro para.
+
 2015-03-08  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	Release: 0.5.2
