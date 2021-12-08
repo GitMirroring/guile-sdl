@@ -1,5 +1,11 @@
 2021-12-08  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[build int] Decruft: drop ax_check_compiler_flags.m4
+
+	* build-aux/ax_check_compiler_flags.m4: Delete.
+
+2021-12-08  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[build int] Update ax_gcc_x86_cpuid.m4 from GNU Autoconf-Archive
 
 	* build-aux/ax_gcc_x86_cpuid.m4: Update.
