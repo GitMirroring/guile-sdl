@@ -19,7 +19,7 @@ AC_INIT([guile-sdl],[0.5.2],[bug-guile-sdl@gnu.org])
 AC_CONFIG_AUX_DIR([build-aux])
 AC_CONFIG_MACRO_DIR([build-aux])
 AC_CONFIG_HEADERS([src/config.h])
-AM_INIT_AUTOMAKE([1.12.2 gnu serial-tests no-dist-gzip dist-lzip dist-xz])
+AM_INIT_AUTOMAKE([1.12.2 gnu serial-tests no-dist-gzip dist-lzip])
 
 # Make sure configuration doesn't auto-compile anything.
 GUILE_AUTO_COMPILE=0
