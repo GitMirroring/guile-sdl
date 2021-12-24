@@ -138,7 +138,7 @@ SOFIXFLAGS = no-la,no-symlinks
 updatemodcat = $(MAKE) $(AM_MAKEFLAGS) update-libsite-module-catalog
 
 install-data-hook:
-	$(bx)/sofix $(SOFIXFLAGS) $(soargs)
+	$(gx) sofix $(SOFIXFLAGS) $(soargs)
 if LAME
 	@if [ 1 = '$(FOR_MAKE_CHECK)' ] ; then		\
 	  for la in $(pkglib_LTLIBRARIES) ; do 		\
@@ -155,7 +155,7 @@ else !LAME
 endif !LAME
 
 uninstall-hook:
-	$(bx)/uninstall-sofixed $(soargs)
+	$(gx) uninstall-sofixed $(soargs)
 if !LAME
 	$(updatemodcat)
 endif !LAME

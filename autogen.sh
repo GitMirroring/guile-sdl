@@ -16,6 +16,8 @@ guile-baux-tool snuggle h src/snuggle
 guile-baux-tool import \
     pascal-pool \
     text-db-table \
+    sofix \
+    uninstall-sofixed \
     re-prefixed-site-dirs \
     c2x \
     gen-scheme-wrapper \

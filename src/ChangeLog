@@ -1,3 +1,10 @@
+2021-12-24  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[build] Use sofix, uninstall-sofixed from Guile-BAUX
+
+	* Makefile.am (install-data-hook): Use ‘$(gx) sofix’.
+	(uninstall-hook): Use ‘$(gx) uninstall-sofixed’.
+
 2021-12-11  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	Release: 0.5.3

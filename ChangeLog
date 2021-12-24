@@ -1,3 +1,13 @@
+2021-12-24  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[build] Use sofix, uninstall-sofixed from Guile-BAUX
+
+	* autogen.sh: Import Guile-BAUX modules ‘sofix’, ‘uninstall-sofixed’.
+	* Makefile.am (EXTRA_DIST): Remove build-aux/sofix,
+	build-aux/uninstall-sofixed.
+	* build-aux/sofix: Delete file.
+	* build-aux/uninstall-sofixed: Delete file.
+
 2021-12-11  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	Release: 0.5.3
