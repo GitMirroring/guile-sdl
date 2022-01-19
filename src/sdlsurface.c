@@ -614,7 +614,7 @@ Return pixel data of @var{surface} as a new uniform vector.
 The uvec has type @code{u8}, @code{u16} or @code{u32}, corresponding
 to the @var{surface} depth, with @var{height} x @var{width} elements.
 A 24bpp surface --- @var{depth-in-bytes} of 3 --- is expanded (per pixel)
-to @code{u32}, leaving the high nybble clear.
+to @code{u32}, leaving the high byte clear.
 
 Optional arg @var{squash} non-@code{#f} means to
 return a u8vector regardless of @var{surface} depth,

@@ -1,3 +1,9 @@
+2022-01-19  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[doc] Fix bug: s/nybble/byte/
+
+	* sdlsurface.c (surface_pixels): ...here, in doc comment.
+
 2021-12-24  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[build] Use sofix, uninstall-sofixed from Guile-BAUX
