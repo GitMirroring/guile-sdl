@@ -966,20 +966,30 @@ Blit from 32-bit surface @var{src} rectangle @var{srect}
 to 32-bit surface @var{dst} rectangle @var{drect}.
 Return @code{#t} if there are no problems.
 
-Note that unlike @code{blit-surface} (@pxref{Video}),
-all arguments must be fully specified.  This restriction
-may be relaxed in the future.  */)
+Both @var{srect} and @var{drect} may be @code{#f} to
+indicate the entire surface as source or destination.  */)
 {
 #define FUNC_NAME s_blit_rgba
+  SDL_Rect *csrect = NULL;
+  SDL_Rect *cdrect = NULL;
+
   ASSERT_SURFACE (src, 1);
-  ASSERT_RECT (srect, 2);
+  if (NOT_FALSEP (srect))
+    {
+      ASSERT_RECT (srect, 2);
+      csrect = UNPACK_RECT (srect);
+    }
   ASSERT_SURFACE (dst, 3);
-  ASSERT_RECT (drect, 4);
+  if (NOT_FALSEP (drect))
+    {
+      ASSERT_RECT (drect, 4);
+      cdrect = UNPACK_RECT (drect);
+    }
 
   RETURN_TRUE_IF_0 (SDL_gfxBlitRGBA (UNPACK_SURFACE (src),
-                                     UNPACK_RECT (srect),
+                                     csrect,
                                      UNPACK_SURFACE (dst),
-                                     UNPACK_RECT (drect)));
+                                     cdrect));
 #undef FUNC_NAME
 }
 

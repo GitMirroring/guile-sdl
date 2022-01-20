@@ -1,5 +1,12 @@
 2022-01-20  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[gfx] Accept ‘#f’ as 2nd, 4th args to ‘blit-rgba’
+
+	* sdlgfx.c (blit_rgba): If 2nd or 4th arg is ‘#f’,
+	arrange to pass NULL for that arg to ‘SDL_gfxBlitRGBA’.
+
+2022-01-20  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[gfx] Fix bug: Handle uint ‘c’ in imfi-{add,sub}-c
 
 	* sdlgfx.c (imfi_add_c, imfi_sub_c):
