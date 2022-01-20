@@ -13,6 +13,21 @@
 
 @tsin m (sdl sdl)
 
+The external representation of a Pixel Format object is:
+
+@example
+#<SDL-Pixel-Format @var{palette} @var{depth} @var{ck} @var{a} @var{chan}>
+@end example
+
+@noindent
+where @var{palette} is the number of colors in the palette, or
+@samp{-1} if no palette is available; @var{depth} is the bits per
+pixel; @var{ck} is the hex value of the colorkey; @var{a} is the alpha
+value (0-255, inclusive); and @var{chan} is a concatenation of
+@samp{R} when there is a red mask, @samp{G} when there is a green
+mask, @samp{B} when there is a blue mask, and @samp{A} when there is
+an alpha mask.
+
 @tsin i init
 
 @tsin i init-subsystem
@@ -50,6 +65,17 @@
 
 @section Rectangles
 
+The external representation of a Rectangle object is:
+
+@example
+#<SDL-Rect @var{w}x@var{h}@var{s}@var{x}@var{s}@var{y}>
+@end example
+
+@noindent
+where @var{w} and @var{h} are the width and height of the rectangle,
+and @var{x} and @var{y} are its horizontal and vertical coordinates.
+@var{s} may be @samp{+} or @samp{-}.
+
 @tsin i rect?
 
 @tsin i make-rect
@@ -77,6 +103,17 @@
 @tsin i flip
 
 @section Colors
+
+The external representation of a Color object is:
+
+@example
+#<SDL-Color @var{r} @var{g} @var{b}>
+@end example
+
+@noindent
+where @var{r} is the decimal value of the color object's red
+component, and @var{g} and @var{b} the likewise respective green and
+blue components.
 
 @tsin i color?
 
@@ -157,6 +194,20 @@
 @tsin i get-app-state
 
 @section Surface
+
+The external representation of a Surface object is:
+
+@example
+;; normally:
+#<SDL-Surface @var{w}x@var{h} @var{depth} bpp>
+
+;; when the object is not associated with a SDL_Surface:
+#<SDL-Surface NULL>
+@end example
+
+@noindent
+where @var{w} and @var{h} are the width and height of the surface, and
+@var{depth} is its bit-depth (e.g., @samp{32} for an RGBA surface).
 
 @tsin i make-surface
 
@@ -428,6 +479,16 @@ effectively the same as specifying @code{centered}.
 @node Joystick
 @chapter Joystick
 
+The external representation of a Joystick object is:
+
+@example
+#<SDL-Joystick @var{index}>
+@end example
+
+@noindent
+where @var{index} is a decimal number of the joystick,
+or @samp{-1} if the object is not associated with a joystick.
+
 @tsin i num-joysticks
 
 @tsin i joystick?
@@ -464,6 +525,17 @@ effectively the same as specifying @code{centered}.
 
 @node CDROM
 @chapter CDROM
+
+The external representation of a CDROM Drive object is:
+
+@example
+#<SDL-CD [@var{status}]>
+@end example
+
+@noindent
+where @var{status} is one of @samp{TRAY EMPTY}, @samp{STOPPED},
+@samp{PLAYING}, @samp{PAUSED}, @samp{DRIVE ERROR}, or @samp{???}.
+(Normally, the last one should never appear.)
 
 @tsin i cd?
 
@@ -699,6 +771,15 @@ to the audio device.
 @tsin i shrink-surface
 
 @section Managing Frame Rate
+
+The external representation of an FPS Manager object is:
+
+@example
+#<FPS-manager @var{r}Hz>
+@end example
+
+@noindent
+where @var{r} is the decimal framerate that the object manages.
 
 @tsin i make-fps-manager
 

@@ -1,5 +1,18 @@
 2022-01-20  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[doc] Describe external representation of objects
+
+	* ref.texh (General SDL): Add description of
+	external representation of a Pixel Format object.
+	(Video): Likewise for a Rectangle object.
+	Likewise for a Color object.
+	Likewise for a Surface object.
+	(Events): Likewise for a Joystick object.
+	(CDROM): Likewise for a CDROM Drive object.
+	(SDL_gfx): Likewise for an FPS Manager object.
+
+2022-01-20  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[doc] Use ‘and’ instead of one-armed-‘if’
 
 	* guile-sdl.texi (Quick Start): ...here, in image browser example.
