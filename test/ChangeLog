@@ -1,3 +1,11 @@
+2022-01-20  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[v] Also initialize event thread
+
+	This fixes an intermittent crash w/ some Guile/SDL combinations.
+
+	* cursor.scm <top-level>: ...here, in ‘SDL:init’ call.
+
 2021-12-11  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	Release: 0.5.3

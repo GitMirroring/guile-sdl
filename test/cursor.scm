@@ -19,7 +19,7 @@
 (use-modules ((sdl sdl) #:prefix SDL:))
 
 ;; initialize the SDL video module
-(SDL:init 'video)
+(SDL:init '(video event-thread))
 
 ;; get a sample rect size from a list of available modes
 (define test-rect
