@@ -1,3 +1,10 @@
+2022-01-20  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[doc] Remove period at end of menu description lines
+
+	* guile-sdl.texi (Top): ...here,
+	for "Stashes" and "GNU FDL" entries.
+
 2021-12-11  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	Release: 0.5.3

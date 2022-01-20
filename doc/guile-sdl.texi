@@ -89,8 +89,8 @@ This manual is
 
 * Excuses::                     Undone Wrapping
 
-* Stashes::                     Sets of numerically-backed symbols.
-* GNU FDL::                     Copying and sharing this documentation.
+* Stashes::                     Sets of numerically-backed symbols
+* GNU FDL::                     Copying and sharing this documentation
 * Index::
 @end menu
 
