@@ -797,6 +797,23 @@ where @var{r} is the decimal framerate that the object manages.
 
 @section Image Filtering
 
+The image filtering procedures take one or more surfaces --- the
+``source(s)'', identified by @var{s}, @var{s1}, @var{s2} --- and
+perform an operation on them, writing the result to the
+``destination'' (@var{d}) surface.
+The sources and destination must all have the same
+width, height and pixel format.
+(This pixel format requirement may be relaxed in the future.)
+The procedures return @code{#t} on success, else @code{#f}.
+
+With the exception of @code{imfi-add-c} and @code{imfi-sub-c}, all
+bytes in a pixel are subject to the same operation.
+For the two exceptions, if the @var{c} (constant) argument value is
+more than 255 (does not fit in 8 bits), the constant is interpreted as
+a field of four channels and the operation occurs on a per-channel
+basis; otherwise (constant fits in 8 bits), a byte-wise operation is
+performed as usual.
+
 @tsin i imfi-mmx?
 
 @tsin i imfi-add

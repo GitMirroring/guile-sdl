@@ -1,5 +1,11 @@
 2022-01-20  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[doc] Document imfi-* behavior generally
+
+	* ref.texh (SDL_gfx): ...here, in section "Image Filtering".
+
+2022-01-20  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[doc] Describe external representation of objects
 
 	* ref.texh (General SDL): Add description of
