@@ -875,6 +875,8 @@ These are available in module @code{(sdl misc-utils)}.
 
 @tsin i exact-truncate
 
+@tsin i exact-floor
+
 @tsin i call-with-clip-rect
 
 @tsin i rotate-square

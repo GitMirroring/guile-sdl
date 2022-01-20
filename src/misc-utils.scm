@@ -21,6 +21,7 @@
 
 (define-module (sdl misc-utils)
   #:export (exact-truncate
+            exact-floor
             call-with-clip-rect
             rotate-square
             rectangle-closure
@@ -49,6 +50,11 @@
 ;;
 (define (exact-truncate number)
   (inexact->exact (truncate number)))
+
+;; Return the exact floor (rounding to negative infinity) of @var{number}.
+;;
+(define (exact-floor number)
+  (inexact->exact (floor number)))
 
 ;; Set default clip rect to @var{rect}, call @var{thunk}, and restore it.
 ;; @var{thunk} is a procedure that takes no arguments.

@@ -1,5 +1,13 @@
 2022-01-20  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[misc] Add back ‘exact-floor’
+
+	Zonking it in 2011 was a mistake.  Why not have both?
+
+	* misc-utils.scm (exact-floor): New proc, exported.
+
+2022-01-20  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[gfx] Accept ‘#f’ as 2nd, 4th args to ‘blit-rgba’
 
 	* sdlgfx.c (blit_rgba): If 2nd or 4th arg is ‘#f’,
