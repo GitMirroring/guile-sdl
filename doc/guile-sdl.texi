@@ -180,17 +180,17 @@ backwards, and escape or q to quit.
 
 ;; event handler
 (let handle ((e (SDL:make-event)))
-  (if (SDL:wait-event e)
-    (case (SDL:event:type e)
-      ((key-down)
-       (case (SDL:event:key:keysym:sym e)
-         ((left backspace)
-          (show (prev-image)))
-         ((right space)
-          (show (next-image)))
-         ((escape q)
-          (SDL:quit)
-          (quit))))))
+  (and (SDL:wait-event e)
+       (case (SDL:event:type e)
+         ((key-down)
+          (case (SDL:event:key:keysym:sym e)
+            ((left backspace)
+             (show (prev-image)))
+            ((right space)
+             (show (next-image)))
+            ((escape q)
+             (SDL:quit)
+             (quit))))))
   (handle e))
 @end lisp
 
