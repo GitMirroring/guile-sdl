@@ -1,5 +1,12 @@
 2022-01-20  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[gfx] Fix bug: Handle uint ‘c’ in imfi-{add,sub}-c
+
+	* sdlgfx.c (imfi_add_c, imfi_sub_c):
+	Use ‘C_ULONG’ on 3rd arg, not ‘C_INT’, to convert Scheme to C.
+
+2022-01-20  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[C] Revert ‘XInitThreads’ hack
 
 	This reverts 2021-12-07, "Call ‘XInitThreads’ as part of ‘(sdl sdl)’

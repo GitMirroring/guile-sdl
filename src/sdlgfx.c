@@ -1241,7 +1241,7 @@ D = saturation255 (S + C).  */)
   unsigned int cc;
   SD_DECL_AND_CHECK ();
   ASSERT_NUMBER (c, 3);
-  cc = C_INT (c);
+  cc = C_ULONG (c);
   RETURN_TRUE_IF_0 (~0xffUL & cc
                     ? SDL_imageFilterAddUint (s, d, len, cc)
                     : SDL_imageFilterAddByte (s, d, len, cc));
@@ -1275,7 +1275,7 @@ D = saturation0 (S - C).  */)
   unsigned int cc;
   SD_DECL_AND_CHECK ();
   ASSERT_NUMBER (c, 3);
-  cc = C_INT (c);
+  cc = C_ULONG (c);
   RETURN_TRUE_IF_0 (~0xffUL & cc
                     ? SDL_imageFilterSubUint (s, d, len, cc)
                     : SDL_imageFilterSubByte (s, d, len, cc));
