@@ -1,3 +1,13 @@
+2022-01-20  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[C] Revert ‘XInitThreads’ hack
+
+	This reverts 2021-12-07, "Call ‘XInitThreads’ as part of ‘(sdl sdl)’
+	init".  See also: <https://www.gnuvola.org/u/2022/01/08h13.html>.
+
+	* sdl.c: Don't #include <X11/Xlib.h>.
+	(init_module): Remove call to ‘XInitThreads’.
+
 2022-01-19  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[doc] Fix bug: s/nybble/byte/
