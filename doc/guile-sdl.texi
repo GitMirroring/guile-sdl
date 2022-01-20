@@ -126,7 +126,7 @@ using space, n or right to go forward, backspace, p or left to go
 backwards, and escape or q to quit.
 
 @lisp
-;; load the SDL module and some useful srfi's
+;; load the SDL module and some useful SRFIs
 (use-modules ((sdl sdl) #:prefix SDL:)
              (srfi srfi-1)
              (srfi srfi-2))
