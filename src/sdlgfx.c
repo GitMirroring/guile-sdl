@@ -964,7 +964,8 @@ PRIMPROC
  doc: /***********
 Blit from 32-bit surface @var{src} rectangle @var{srect}
 to 32-bit surface @var{dst} rectangle @var{drect}.
-Return @code{#t} if there are no problems.
+Return @code{#f} if there were problems (use @code{get-error}
+for more info); 1 if a blit was performed; 0 otherwise.
 
 Both @var{srect} and @var{drect} may be @code{#f} to
 indicate the entire surface as source or destination.  */)
@@ -972,6 +973,7 @@ indicate the entire surface as source or destination.  */)
 #define FUNC_NAME s_blit_rgba
   SDL_Rect *csrect = NULL;
   SDL_Rect *cdrect = NULL;
+  int ret;
 
   ASSERT_SURFACE (src, 1);
   if (NOT_FALSEP (srect))
@@ -986,10 +988,13 @@ indicate the entire surface as source or destination.  */)
       cdrect = UNPACK_RECT (drect);
     }
 
-  RETURN_TRUE_IF_0 (SDL_gfxBlitRGBA (UNPACK_SURFACE (src),
-                                     csrect,
-                                     UNPACK_SURFACE (dst),
-                                     cdrect));
+  ret = SDL_gfxBlitRGBA (UNPACK_SURFACE (src),
+                         csrect,
+                         UNPACK_SURFACE (dst),
+                         cdrect);
+  return (0 > ret
+          ? SCM_BOOL_F
+          : NUM_INT (ret));
 #undef FUNC_NAME
 }
 
