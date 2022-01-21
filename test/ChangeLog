@@ -1,3 +1,10 @@
+2022-01-21  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[v] Limit shift amount to 7 bits for imfi-{ashl,ashr,bshl}
+
+	* gfx.scm <top-level>: Change the ‘random’ arg to 8
+	for ‘imfi-ashl’, ‘imfi-ashr’, ‘imfi-bshl’.
+
 2022-01-20  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[v] Also initialize event thread

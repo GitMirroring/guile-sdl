@@ -116,14 +116,14 @@
             (lambda () (three-op-c GFX:imfi-add-c 128))
             (lambda () (three-op-c GFX:imfi-add-c-to-half 128))
             (lambda () (three-op-c GFX:imfi-sub-c 128))
-            (lambda () (three-op-c GFX:imfi-ashr 32))
+            (lambda () (three-op-c GFX:imfi-ashr 8))
             (lambda () (three-op-c GFX:imfi-lshr 32))
             (lambda () (three-op-c GFX:imfi-mul-c 8))
             (lambda () (GFX:imfi-ashr-mul-c
                         head head (random 32) (random 128)))
-            (lambda () (three-op-c GFX:imfi-bshl 32))
+            (lambda () (three-op-c GFX:imfi-bshl 8))
             (lambda () (three-op-c GFX:imfi-lshl 32))
-            (lambda () (three-op-c GFX:imfi-ashl 32))
+            (lambda () (three-op-c GFX:imfi-ashl 8))
             (lambda () (three-op-c GFX:imfi-binarize 256))
             (lambda () (GFX:imfi-clip
                         head head (random 128) (+ 128 (random 128))))
