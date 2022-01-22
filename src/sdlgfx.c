@@ -959,6 +959,26 @@ Otherwise, do nothing and return @code{#f}.  */)
 
 
 PRIMPROC
+(multiply_pixel_alpha_x, "multiply-pixel-alpha!", 2, 0, 0,
+ (SCM surface, SCM factor),
+ doc: /***********
+Multiply the alpha channel of 32-bit @var{surface} by @var{factor},
+an integer 0-255, inclusive.  The result is scaled back; the effective
+factor is @var{factor}/256.  Return @code{#t} if alpha was changed.  */)
+{
+#define FUNC_NAME s_multiply_pixel_alpha_x
+  ASSERT_SURFACE (surface, 1);
+  ASSERT_INTEGER (factor, 2);
+
+  return (1 == SDL_gfxMultiplyAlpha (UNPACK_SURFACE (surface),
+                                     (Uint8) C_ULONG (factor))
+          ? SCM_BOOL_T
+          : SCM_BOOL_F);
+#undef FUNC_NAME
+}
+
+
+PRIMPROC
 (blit_rgba, "blit-rgba", 4, 0, 0,
  (SCM src, SCM srect, SCM dst, SCM drect),
  doc: /***********

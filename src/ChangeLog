@@ -1,5 +1,11 @@
 2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[gfx] New (sdl gfx) proc: multiply-pixel-alpha!
+
+	* sdlgfx.c (multiply_pixel_alpha_x): New PRIMPROC.
+
+2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[sdl] New (sdl sdl) proc: must-lock?
 
 	* sdlsurface.c (must_lock_p): New PRIMPROC.

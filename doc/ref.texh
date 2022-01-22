@@ -797,6 +797,8 @@ where @var{r} is the decimal framerate that the object manages.
 
 @tsin i set-pixel-alpha!
 
+@tsin i multiply-pixel-alpha!
+
 @tsin i blit-rgba
 
 @section Image Filtering
