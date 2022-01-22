@@ -259,6 +259,8 @@ otherwise nothing.
 
 @tsin i surface-pixels
 
+@tsin i must-lock?
+
 @node Events
 @chapter Events
 

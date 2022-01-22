@@ -1,5 +1,11 @@
 2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[sdl] New (sdl sdl) proc: must-lock?
+
+	* sdlsurface.c (must_lock_p): New PRIMPROC.
+
+2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[sdl] Add locked bit to surface xrep
 
 	* sdlsurface.c (print_surface): If the surface is locked,

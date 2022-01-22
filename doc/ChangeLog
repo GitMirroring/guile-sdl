@@ -1,5 +1,11 @@
 2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[sdl] New (sdl sdl) proc: must-lock?
+
+	* ref.texh (Video): Add @tsin for ‘must-lock?’.
+
+2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[sdl] Add locked bit to surface xrep
 
 	* ref.texh (Video): Update Surface xrep description.

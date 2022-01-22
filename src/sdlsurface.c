@@ -691,6 +691,20 @@ with @var{height} x @var{width} x @var{depth-in-bytes} elements.  */)
 }
 
 
+PRIMPROC
+(must_lock_p, "must-lock?", 1, 0, 0,
+ (SCM surface),
+ doc: /***********
+Return @code{#t} if @var{surface} needs to be locked before access.
+Failure to do so may result in a segfault.  */)
+{
+#define FUNC_NAME s_must_lock_p
+  ASSERT_SURFACE (surface, 1);
+  return BOOLEAN (SDL_MUSTLOCK (UNPACK_SURFACE (surface)));
+#undef FUNC_NAME
+}
+
+
 
 #include "k/alphalim.c"
 
