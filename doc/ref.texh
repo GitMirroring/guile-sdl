@@ -199,7 +199,7 @@ The external representation of a Surface object is:
 
 @example
 ;; normally:
-#<SDL-Surface @var{w}x@var{h} @var{depth} bpp>
+#<SDL-Surface @var{w}x@var{h} @var{depth} bpp @var{lock}>
 
 ;; when the object is not associated with a SDL_Surface:
 #<SDL-Surface NULL>
@@ -208,6 +208,8 @@ The external representation of a Surface object is:
 @noindent
 where @var{w} and @var{h} are the width and height of the surface, and
 @var{depth} is its bit-depth (e.g., @samp{32} for an RGBA surface).
+If the surface is locked, @var{lock} displays as @samp{L},
+otherwise nothing.
 
 @tsin i make-surface
 

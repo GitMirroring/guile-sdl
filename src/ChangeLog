@@ -1,3 +1,10 @@
+2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[sdl] Add locked bit to surface xrep
+
+	* sdlsurface.c (print_surface): If the surface is locked,
+	arrange to display "L" right before closing angle-bracket.
+
 2022-01-21  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[gfx] Change rv of ‘blit-rgba’ to be more informative

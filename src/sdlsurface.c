@@ -60,9 +60,12 @@ print_surface (SCM surface_smob, SCM port, UNUSED scm_print_state *pstate)
   char buf[80], sbuf[64];
 
   if (surface)
-    snprintf (sbuf, 64, "%dx%d %d bpp",
+    snprintf (sbuf, 64, "%dx%d %d bpp%s",
               surface->w, surface->h,
-              surface->format->BitsPerPixel);
+              surface->format->BitsPerPixel,
+              (surface->locked
+               ? " L"
+               : ""));
 
   snprintf (buf, 80, "#<%s %s>", surface_nick, surface ? sbuf : "NULL");
   scm_puts (buf, port);
