@@ -915,6 +915,27 @@ or @code{#f} if unsuccessful.  */)
 
 
 PRIMPROC
+(fps_manager_count, "fps-manager-count", 1, 0, 0,
+ (SCM mgr),
+ doc: /***********
+Return the frame count of FPS manager @var{mgr},
+or @code{#f} if unsuccessful.
+A frame is counted each time @code{fps-manager-delay!} is called.  */)
+{
+#define FUNC_NAME s_fps_manager_count
+  int ret;
+
+  ASSERT_FPSMGR (mgr, 1);
+
+  ret = SDL_getFramecount (UNPACK_FPSMGR (mgr));
+  return (0 > ret
+          ? SCM_BOOL_F
+          : NUM_INT (ret));
+#undef FUNC_NAME
+}
+
+
+PRIMPROC
 (fps_manager_delay_x, "fps-manager-delay!", 1, 0, 0,
  (SCM mgr),
  doc: /***********

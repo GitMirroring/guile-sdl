@@ -791,6 +791,8 @@ where @var{r} is the decimal framerate that the object manages.
 
 @tsin i fps-manager-get
 
+@tsin i fps-manager-count
+
 @tsin i fps-manager-delay!
 
 @section RGBA Extras

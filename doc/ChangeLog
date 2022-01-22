@@ -1,5 +1,11 @@
 2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[gfx] New (sdl gfx) proc: fps-manager-count
+
+	* ref.texh (SDL_gfx): Add @tsin for ‘fps-manager-count’.
+
+2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[gfx] New (sdl gfx) proc: multiply-pixel-alpha!
 
 	* ref.texh (SDL_gfx): Add @tsin for ‘multiply-pixel-alpha!’.
