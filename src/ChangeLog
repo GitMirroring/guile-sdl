@@ -1,5 +1,12 @@
 2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[gfx] Handle case where ‘SDL_framerateDelay’ has meaningful rv
+
+	* sdlgfx.c (fps_manager_delay_x):
+	Bifurcate on ‘FPS_DELAY_RV_MEANINGFUL’.
+
+2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[gfx] New (sdl gfx) proc: fps-manager-count
 
 	* sdlgfx.c (fps_manager_count): New PRIMPROC.

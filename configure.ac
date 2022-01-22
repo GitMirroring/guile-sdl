@@ -116,6 +116,22 @@ AS_IF([test xyes = x"$enable_embedded_gfx"],:,
   [LIBS="$LIBS -lSDL_gfx"],
   [GSDL_BUMMER([SDL_gfx library])])])
 
+dnl Check if SDL_framerateDelay has a meaningful return value.
+AC_CACHE_CHECK([if SDL_framerateDelay has a meaningful return value],
+[gfx_cv_fps_delay_rv_meaningful],
+[AS_IF([test xyes = x"$enable_embedded_gfx"],
+ [gfx_cv_fps_delay_rv_meaningful=no], dnl already know for SDL_gfx 2.0.22
+ [saved_CFLAGS="$CFLAGS"
+  CFLAGS="$CFLAGS $SDL_CFLAGS"
+  AC_COMPILE_IFELSE([AC_LANG_PROGRAM([[@%:@include "SDL_framerate.h"]],
+                     [unsigned int ans = SDL_framerateDelay (NULL);])],
+   [gfx_cv_fps_delay_rv_meaningful=yes],
+   [gfx_cv_fps_delay_rv_meaningful=no])
+  CFLAGS="$saved_CFLAGS"])])
+AS_IF([test xyes = x"$gfx_cv_fps_delay_rv_meaningful"],
+[AC_DEFINE([FPS_DELAY_RV_MEANINGFUL],1,
+ [Define to 1 if SDL_framerateDelay returns something meaningful.])])
+
 dnl Bindings for optional libs.
 GUILE_SDL_OPTLIB([mixer],[Mix_OpenAudio])
 GUILE_SDL_OPTLIB([ttf],[TTF_Init])

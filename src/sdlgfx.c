@@ -939,14 +939,24 @@ PRIMPROC
 (fps_manager_delay_x, "fps-manager-delay!", 1, 0, 0,
  (SCM mgr),
  doc: /***********
-Request an appropriate delay from FPS manager @var{mgr}.  */)
+Request an appropriate delay from FPS manager @var{mgr}.
+For some versions of SDL_gfx (not the embedded one, currently),
+return the number of milliseconds elapsed since the last call.
+This value may be 0 (zero).  */)
 {
 #define FUNC_NAME s_fps_manager_delay_x
   ASSERT_FPSMGR (mgr, 1);
 
-  SDL_framerateDelay (UNPACK_FPSMGR (mgr));
+#if FPS_DELAY_RV_MEANINGFUL
 
+  return NUM_INT (SDL_framerateDelay (UNPACK_FPSMGR (mgr)));
+
+#else  /* !FPS_DELAY_RV_MEANINGFUL */
+
+  SDL_framerateDelay (UNPACK_FPSMGR (mgr));
   RETURN_UNSPECIFIED;
+
+#endif  /* !FPS_DELAY_RV_MEANINGFUL */
 #undef FUNC_NAME
 }
 

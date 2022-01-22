@@ -1,3 +1,11 @@
+2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[gfx] Handle case where ‘SDL_framerateDelay’ has meaningful rv
+
+	* configure.ac (gfx_cv_fps_delay_rv_meaningful):
+	New AC_CACHE_CHECK.
+	(FPS_DELAY_RV_MEANINGFUL): New conditional AC_DEFINE.
+
 2021-12-24  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[build] Use sofix, uninstall-sofixed from Guile-BAUX
