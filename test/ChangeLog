@@ -1,3 +1,9 @@
+2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[v] Exercise ‘(sdl gfx) multiply-pixel-alpha!’
+
+	* gfx.scm ["mess w/ alpha"]: ...here.
+
 2022-01-21  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[v] If ‘blit-rgba’ returns #f, signal error

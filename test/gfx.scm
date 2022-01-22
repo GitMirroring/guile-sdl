@@ -314,6 +314,7 @@
         (or (GFX:blit-rgba s-32 srect blot brect)
             (error "GFX:blit-rgba badness:" (SDL:get-error)))
         (GFX:set-pixel-alpha! blot (random 192))
+        (GFX:multiply-pixel-alpha! blot (random 256))
         (SDL:blit-surface blot brect SCREEN srect)))
     (SDL:flip)))
 
