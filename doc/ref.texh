@@ -766,6 +766,9 @@ to the audio device.
 
 @section Rotation / Zooming
 
+For @code{roto-zoom-surface} and @code{roto-zoom-surface-xy},
+a positive angle means counter-clockwise rotation.
+
 @tsin i roto-zoom-surface
 
 @tsin i roto-zoom-surface-xy

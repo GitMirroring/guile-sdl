@@ -1,3 +1,10 @@
+2022-01-27  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[doc] Document direction of rotation for roto-zoom-surface{,-xy}
+
+	* ref.texh (SDL_gfx): ...here, w/ a short para prior to the
+	documentatin of ‘roto-zoom-surface’, ‘roto-zoom-surface-xy’.
+
 2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[gfx] New (sdl gfx) proc: fps-manager-count
