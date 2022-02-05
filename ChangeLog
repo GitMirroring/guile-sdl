@@ -1,3 +1,12 @@
+2022-02-05  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[build] Adapt configury to SDL_gfx 2.0.26
+
+	* configure.ac (gfx_cv_fps_delay_rv_meaningful):
+	Change default value for embedded SDL_gfx to ‘yes’.
+	(long): Delete AC_CHECK_SIZEOF.
+	(CHECK_MMX_USABILITY): Call unconditionally.
+
 2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[gfx] Handle case where ‘SDL_framerateDelay’ has meaningful rv

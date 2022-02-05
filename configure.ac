@@ -120,7 +120,7 @@ dnl Check if SDL_framerateDelay has a meaningful return value.
 AC_CACHE_CHECK([if SDL_framerateDelay has a meaningful return value],
 [gfx_cv_fps_delay_rv_meaningful],
 [AS_IF([test xyes = x"$enable_embedded_gfx"],
- [gfx_cv_fps_delay_rv_meaningful=no], dnl already know for SDL_gfx 2.0.22
+ [gfx_cv_fps_delay_rv_meaningful=yes], dnl already know for SDL_gfx 2.0.26
  [saved_CFLAGS="$CFLAGS"
   CFLAGS="$CFLAGS $SDL_CFLAGS"
   AC_COMPILE_IFELSE([AC_LANG_PROGRAM([[@%:@include "SDL_framerate.h"]],
@@ -137,8 +137,6 @@ GUILE_SDL_OPTLIB([mixer],[Mix_OpenAudio])
 GUILE_SDL_OPTLIB([ttf],[TTF_Init])
 
 dnl Arch-specific checks.
-
-AC_CHECK_SIZEOF([long])
 
 AC_DEFUN([CHECK_MMX_USABILITY],[
 
@@ -158,9 +156,9 @@ AS_IF([test $ax_cv_have_mmx_ext = yes],
 
 ])dnl CHECK_MMX_USABILITY
 
-dnl The asm in src/SDL_gfx/*.c uses ‘pusha’, which is not supported in
-dnl "64-bit mode".  We assume ‘4 == sizeof (long)’ means "32-bit mode".
-AS_IF([test 4 = $ac_cv_sizeof_long],[CHECK_MMX_USABILITY])
+dnl With SDL_gfx 2.0.26, the pusha/popa problem is gone.
+dnl IOW, we can check for MMX and use it, unconditionally.
+CHECK_MMX_USABILITY
 
 ##----------------------------------------------------------------------------
 ##: transfer ‘CFLAGS’ to ‘NORMAL_CFLAGS’
