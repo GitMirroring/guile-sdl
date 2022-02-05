@@ -1,5 +1,9 @@
 2022-02-05  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	Release: 0.6.0
+
+2022-02-05  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[gfx int] Use Sint16
 
 	* SDL_gfx/SDL_gfxPrimitives.c (_murphyIteration):

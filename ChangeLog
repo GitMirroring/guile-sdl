@@ -1,5 +1,11 @@
 2022-02-05  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	Release: 0.6.0
+
+	* configure.ac (AC_INIT): Bump version to "0.6.0" for release.
+
+2022-02-05  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[build] Adapt configury to SDL_gfx 2.0.26
 
 	* configure.ac (gfx_cv_fps_delay_rv_meaningful):
