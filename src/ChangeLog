@@ -1,3 +1,21 @@
+2022-02-05  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[gfx] Upgrade embedded SDL_gfx to 2.0.26
+
+	* SDL_gfx/LICENSE: Update.
+	* SDL_gfx/README: Update.
+	* SDL_gfx/SDL_framerate.c: Update.
+	* SDL_gfx/SDL_framerate.h: Update.
+	* SDL_gfx/SDL_gfxBlitFunc.c: Update.
+	* SDL_gfx/SDL_gfxBlitFunc.h: Update.
+	* SDL_gfx/SDL_gfxPrimitives.c: Update.
+	* SDL_gfx/SDL_gfxPrimitives.h: Update.
+	* SDL_gfx/SDL_gfxPrimitives_font.h: Update.
+	* SDL_gfx/SDL_imageFilter.c: Update.
+	* SDL_gfx/SDL_imageFilter.h: Update.
+	* SDL_gfx/SDL_rotozoom.c: Update.
+	* SDL_gfx/SDL_rotozoom.h: Update.
+
 2022-01-22  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[gfx] Handle case where ‘SDL_framerateDelay’ has meaningful rv

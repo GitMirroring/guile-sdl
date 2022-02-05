@@ -1,7 +1,7 @@
 
 /* ---- 8x8 font definition ---- */
 
-/*  LGPL (c) A. Schiffler */
+/*  ZLIB (c) A. Schiffler 2001-2012 */
 
 #define GFX_FONTDATAMAX (8*256)
 
@@ -3068,7 +3068,7 @@ static unsigned char gfxPrimitivesFontdata[GFX_FONTDATAMAX] = {
 	0x00,			/* 00000000 */
 
 	/*
-	* 255 0xff 'ÿ'
+	* 255 0xff ' '
 	*/
 	0x00,			/* 00000000 */
 	0x00,			/* 00000000 */
@@ -3080,10 +3080,3 @@ static unsigned char gfxPrimitivesFontdata[GFX_FONTDATAMAX] = {
 	0x00,			/* 00000000 */
 
 };
-
-
-/*
- * Local variables:
- * coding: cp437
- * End:
- */
