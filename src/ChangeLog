@@ -1,5 +1,12 @@
 2022-02-05  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[gfx int] Use Sint16
+
+	* SDL_gfx/SDL_gfxPrimitives.c (_murphyIteration):
+	...here, for ‘px’, ‘py’.
+
+2022-02-05  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[gfx] Upgrade embedded SDL_gfx to 2.0.26
 
 	* SDL_gfx/LICENSE: Update.
