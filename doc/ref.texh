@@ -897,6 +897,8 @@ These are available in module @code{(sdl misc-utils)}.
 
 @tsin i call-with-clip-rect
 
+@tsin i create-rgba-surface
+
 @tsin i rotate-square
 
 @tsin i rectangle-closure

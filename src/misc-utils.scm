@@ -23,6 +23,7 @@
   #:export (exact-truncate
             exact-floor
             call-with-clip-rect
+            create-rgba-surface
             rotate-square
             rectangle-closure
             rectangle<-geometry-string
@@ -65,6 +66,26 @@
     (SDL:set-clip-rect! s rect)
     (thunk)
     (SDL:set-clip-rect! s orig)))
+
+;; Return a new 32bpp RGBA surface with dimensions @var{w} by @var{h} pixels.
+;; The surface has flag @code{src-alpha} set.
+;; The masks are as follows:
+;;
+;; @example
+;; red     #x000000FF
+;; green   #x0000FF00
+;; blue    #x00FF0000
+;; alpha   #xFF000000
+;; @end example
+;;
+(define (create-rgba-surface w h)
+  (SDL:create-rgb-surface '(src-alpha)
+                          w h
+                          32            ; depth
+                          #x000000FF
+                          #x0000FF00
+                          #x00FF0000
+                          #xFF000000))
 
 ;; Return a new surface made by rotating @var{square} by @var{angle} degrees.
 ;; The square retains its original size.

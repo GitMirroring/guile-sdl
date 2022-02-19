@@ -1,3 +1,9 @@
+2022-02-19  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	New (sdl misc-utils) proc: create-rgba-surface
+
+	* misc-utils.scm (create-rgba-surface): New proc, exported.
+
 2022-02-05  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	Release: 0.6.0

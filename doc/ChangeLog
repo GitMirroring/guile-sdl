@@ -1,3 +1,10 @@
+2022-02-19  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	New (sdl misc-utils) proc: create-rgba-surface
+
+	* ref.texh (Miscellaneous Utilities):
+	Add @tsin for ‘create-rgba-surface’.
+
 2022-02-05  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	Release: 0.6.0
