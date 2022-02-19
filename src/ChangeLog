@@ -1,5 +1,12 @@
 2022-02-19  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	Fix and extend ‘(sdl misc-utils) rotate-square’
+
+	* misc-utils.scm: Import ‘(sdl gfx)’ w/ prefix ‘GFX:’.
+	(rotate-square): Rewrite.
+
+2022-02-19  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	New (sdl misc-utils) proc: create-rgba-square
 
 	* misc-utils.scm (create-rgba-square): New proc, exported.
