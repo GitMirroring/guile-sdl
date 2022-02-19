@@ -1,5 +1,11 @@
 2022-02-19  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	New (sdl misc-utils) proc: create-rgba-square
+
+	* misc-utils.scm (create-rgba-square): New proc, exported.
+
+2022-02-19  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	New (sdl misc-utils) proc: create-rgba-surface
 
 	* misc-utils.scm (create-rgba-surface): New proc, exported.

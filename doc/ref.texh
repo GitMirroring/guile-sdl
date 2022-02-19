@@ -899,6 +899,8 @@ These are available in module @code{(sdl misc-utils)}.
 
 @tsin i create-rgba-surface
 
+@tsin i create-rgba-square
+
 @tsin i rotate-square
 
 @tsin i rectangle-closure

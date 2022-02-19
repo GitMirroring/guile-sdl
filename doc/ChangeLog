@@ -1,5 +1,12 @@
 2022-02-19  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	New (sdl misc-utils) proc: create-rgba-square
+
+	* ref.texh (Miscellaneous Utilities):
+	Add @tsin for ‘create-rgba-square’.
+
+2022-02-19  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	New (sdl misc-utils) proc: create-rgba-surface
 
 	* ref.texh (Miscellaneous Utilities):

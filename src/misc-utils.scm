@@ -24,6 +24,7 @@
             exact-floor
             call-with-clip-rect
             create-rgba-surface
+            create-rgba-square
             rotate-square
             rectangle-closure
             rectangle<-geometry-string
@@ -86,6 +87,12 @@
                           #x0000FF00
                           #x00FF0000
                           #xFF000000))
+
+;; Return a new 32bpp RGBA square surface with @var{edge-len} sides.
+;; (Both width and height are @var{edge-len}, an integer.)
+;;
+(define (create-rgba-square edge-len)
+  (create-rgba-surface edge-len edge-len))
 
 ;; Return a new surface made by rotating @var{square} by @var{angle} degrees.
 ;; The square retains its original size.
