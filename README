@@ -9,8 +9,8 @@ Welcome! (or "☡ Guile ∘ SDL ∞")
 	and network functions are not included.  However, there are
 	(optionally configured) bindings for SDL_mixer and SDL_ttf.
 
-	Also included is SDL_gfx 2.0.22 (by Andreas Schiffler) source
-	code (LGPL 2.1) and bindings for it.
+	Also included is SDL_gfx 2.0.26 (by Andreas Schiffler) source
+	code (ZLIB license) and bindings for it.
 
 	This is alpha code (pre 1.0 release), tested with various,
 	but not all, versions of Guile and SDL.  It may have bugs,
